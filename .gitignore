@@ -15,6 +15,7 @@ CLAUDE.md
 
 # Mac/OSX
 .DS_Store
+._*
 
 # Windows
 Thumbs.db
@@ -152,3 +153,17 @@ notebooks/*.pdf
 
 # HF upload
 hf_upload/
+
+# Work directories and experiment outputs
+_workdirs/
+experiment_results/
+
+# PDF files
+*.pdf
+
+# Paper text
+paper_text.txt
+
+# Nohup output
+nohup.out
+experiment.log
